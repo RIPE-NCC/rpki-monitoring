@@ -33,7 +33,7 @@ dependencies {
 
     developmentOnly("org.springframework.boot:spring-boot-devtools")
 
-    implementation("net.ripe.rpki:rpki-commons:2.0")
+    implementation("net.ripe.rpki:rpki-commons:2.1")
 
     implementation("org.springframework.boot:spring-boot-micrometer-tracing-opentelemetry")
     implementation("io.micrometer:micrometer-observation")
