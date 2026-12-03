@@ -48,7 +48,7 @@ variables:
   TERM: dumb
 
 default:
-  image: gradle:9-jdk25-noble@sha256:d5f89dcac0aa2b093abd8d45137a5783880432c4ba2604a661c9e8e45e709469
+  image: gradle:9-jdk25-noble@sha256:91e8f8b5b7e1139419d772c19d73158ebfc4b70d1ab2be05b4ebef4e56dec72d
   before_script:
     - apt-get update &&  apt-get install --yes --no-install-recommends docker.io rsync
 
