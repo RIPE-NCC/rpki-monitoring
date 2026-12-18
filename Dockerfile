@@ -1,4 +1,4 @@
-FROM gradle:9-jdk25-corretto@sha256:d3cfe98a7016f251b7c4e1761fc1797aae2af4b09a5d22121e990a44ff677d8a as builder
+FROM gradle:9-jdk25-corretto@sha256:168ec6786cf2c5fca3fcb534921ed7bbe540a2dfdab17651b8a141e7bfae64a0 as builder
 
 RUN dnf install -y rsync && dnf clean all
 
