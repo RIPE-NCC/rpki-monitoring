@@ -175,7 +175,7 @@ release:latest:
 # - TARGET_TAG: tag used on the target host
 #
 .salt-container-deploy: &salt-container-deploy
-  image: docker-registry.ripe.net/swe/gitlab-ci/debian-deployenv@sha256:5d8e8673850c08667f262210872e3ff6c38fdfbfd9ece9046e50a05d0be5716b
+  image: docker-registry.ripe.net/swe/gitlab-ci/debian-deployenv@sha256:dbf89af9ba7bea23d70e10e95b7e8dea62d3cc0cc177e5784f215f8648667d96
   stage: deploy
   script:
     - if [ -z "${TARGET_CONTAINER}" ]; then echo "set TARGET_CONTAINER"; exit 2; fi
